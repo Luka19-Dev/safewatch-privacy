@@ -16,15 +16,16 @@
 </head>
 <body>
   <h1>Lineup: Privacy Policy</h1>
-  <p class="updated">Last updated: December 8, 2026</p>
+  <p class="updated">Last updated: December 19, 2026</p>
 
   <p>The Lineup mobile application (the "App"), listed on Google Play as "Lineup: Kids TV", is operated by Marine Cargo of Georgia, Inc., 2064 Cropsey Avenue, Apt 5D, Brooklyn, NY 11214, United States, phone +1 347-212-3656, email <a href="mailto:dispatch@marinecargogeorgia.com">dispatch@marinecargogeorgia.com</a> ("we", "our" or "us"). This policy explains what information we collect, how we use it and your rights. Section 4 is our notice to parents about information collected from children.</p>
 
   <h2>1. Information We Collect</h2>
-  <p><strong>Account information.</strong> When a parent creates an account we collect their email address and a password. Firebase Authentication stores the password in hashed form, so we never see or store it in plain text. Each account gets a random account ID.</p>
+  <p><strong>Account information.</strong> When a parent creates an account we collect their email address and a password. Firebase Authentication stores the password in hashed form, so we never see or store it in plain text. Each account gets a random account ID. We use that address to send you account emails: a link to confirm the address and, if you ask for one, a link to reset your password.</p>
   <p><strong>Child profiles.</strong> Parents create a profile for each child with a first name or nickname, an avatar color and settings such as TV Mode and a daily time limit. We also record when the parent gave consent (see Section 4). Children do not create their own accounts.</p>
   <p><strong>Kid login PINs.</strong> A parent can set a 4-digit PIN for each child. PINs are stored only on our server as salted hashes and are never sent back to any phone. When a child signs in with the parent's email and their PIN, the child's phone receives a sign-in that unlocks only that one child profile.</p>
-  <p><strong>Usage data.</strong> We store the YouTube channels a parent approves for each child (with the Shorts or long-form choice). While a child uses the App on their own device we record the videos they watch (video title, channel name, YouTube video ID and time), daily screen-time totals in minutes and requests for extra time.</p>
+  <p><strong>Usage data.</strong> We store the YouTube channels a parent approves for each child (with the Shorts or long-form choice). While a child uses the App, on their own device or on your phone with "Watch as", we record the videos they watch (video title, channel name, YouTube video ID and time), daily screen-time totals in minutes and requests for extra time.</p>
+  <p><strong>Abuse protection.</strong> To stop misuse of account emails, we keep a scrambled (hashed) copy of the email address, account ID or network address that asked for an email. It is deleted automatically within two hours.</p>
   <p><strong>Subscription data.</strong> If you subscribe, RevenueCat processes the subscription on behalf of Google Play or the App Store. RevenueCat receives your Lineup account ID and your purchase history (product, dates and status). We never receive or store payment card details.</p>
 
   <h2>2. How We Use Your Information</h2>
@@ -34,6 +35,7 @@
     <li>To show only the channels you approved and to show you your child's watch history.</li>
     <li>To enforce the screen-time limits you set and handle requests for extra time.</li>
     <li>To check your subscription and unlock the App's features.</li>
+    <li>To send the account emails you ask for (email confirmation and password reset).</li>
   </ul>
   <p>We do not sell your data, use it for advertising or share it with third parties except as described in Section 3.</p>
 
@@ -41,12 +43,13 @@
   <ul>
     <li><strong>Firebase (Google LLC)</strong>: sign-in, cloud database and server functions. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a></li>
     <li><strong>RevenueCat, Inc.</strong>: subscription management, parent accounts only. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy</a></li>
+    <li><strong>Resend, Inc.</strong>: sends Lineup's account emails (email confirmation and password reset). It receives your email address and the email itself. <a href="https://resend.com/legal/privacy-policy" target="_blank">Resend Privacy</a></li>
   </ul>
   <p><strong>YouTube API Services.</strong> Lineup uses YouTube API Services. The App searches public channel information through the YouTube Data API and plays videos in YouTube's embedded player. On every device the player runs in YouTube's privacy-enhanced mode (youtube-nocookie.com) and the player page is built inside the App, so no other website is contacted when a video plays. We check YouTube's "made for kids" status of every video we show. By using Lineup you agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank">YouTube Terms of Service</a>. The <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> explains how Google handles data, including data the YouTube player collects. Lineup never asks for access to your YouTube or Google account. Channel searches you type are sent to the YouTube Data API to find channels; we do not store them.</p>
 
   <h2>4. Children's Privacy: Notice to Parents</h2>
   <p>Lineup is made for parents. A parent sets up every child profile and decides what the child can watch. Children do not create accounts and the App never asks a child to type in personal information.</p>
-  <p><strong>What we collect from children.</strong> When a child uses the App on their own device we collect the viewing activity described in Section 1 (videos watched, daily minutes and requests for extra time) together with a sign-in ID for that device. This counts as personal information under the US Children's Online Privacy Protection Act (COPPA).</p>
+  <p><strong>What we collect from children.</strong> When a child uses the App on their own device, or on your phone through "Watch as", we collect the viewing activity described in Section 1 (videos watched, daily minutes and requests for extra time) together with a sign-in ID for that device. This counts as personal information under the US Children's Online Privacy Protection Act (COPPA).</p>
   <p><strong>How we use it.</strong> Only to run Lineup for the parent: to show the parent the child's watch history and to enforce the time limits the parent set. We do not use it for advertising, we do not sell it and we do not disclose it to anyone except the service providers in Section 3 that host and run the App for us.</p>
   <p><strong>Parental consent.</strong> Before a child can sign in on their own device, the parent must read this notice in the App and confirm that they are the child's parent or legal guardian and agree. Without that consent the child's device cannot sign in and nothing is recorded.</p>
   <p><strong>Your rights as a parent.</strong> You can at any time:</p>
@@ -61,7 +64,7 @@
   <p>Data is stored on Google Firebase servers and is encrypted in transit (TLS) and at rest. Firebase Security Rules make sure that a child's data can be read only by the parent who owns the profile or by a device signed in to that profile with its PIN. Five wrong PINs in a row lock the profile for 15 minutes. We keep a written information security program that covers who can access the data, how access is protected and what we do if something goes wrong.</p>
 
   <h2>6. Data on Your Device</h2>
-  <p>The App keeps a few things on your device: your sign-in session, the child profile signed in on a kid's device and a short-lived cache of YouTube channel and video information so lists load faster. The embedded YouTube player may store its own data as described in the Google Privacy Policy.</p>
+  <p>The App keeps a few things on your device: your sign-in session, the child profile signed in on a kid's device, a short-lived cache of YouTube channel and video information so lists load faster, the language you picked in the App and, while "Watch as" is on, which child's screens to show, so the App stays there until you enter your password. The embedded YouTube player may store its own data as described in the Google Privacy Policy.</p>
 
   <h2>7. Data Retention and Deletion</h2>
   <p>A child's watch history and daily screen-time totals are deleted automatically 90 days after they are recorded. A request for extra time is kept on the child's profile only until the next request replaces it. Account information, child profiles, approved channels and PINs are kept while your account is active, because the App needs them to work.</p>
